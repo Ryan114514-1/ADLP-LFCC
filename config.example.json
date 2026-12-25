@@ -1,0 +1,11 @@
+{
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "reasoning_effort": "low",
+  "max_steps": 24,
+  "confirm_sensitive": true,
+  "auto_screen": true,
+  "voice_enabled": true,
+  "tts_enabled": false
+}

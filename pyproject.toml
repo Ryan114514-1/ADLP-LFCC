@@ -1,0 +1,12 @@
+[project]
+name = "adlp-lfcc"
+version = "2.0.0"
+description = "ADLP-LFCC Aurora Layer / Live Loop: a continuous-screen, voice-led Windows desktop companion for the DeepSeek API."
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10", "pywin32>=300; sys_platform == 'win32'"]
+
+[project.scripts]
+adlp-lfcc = "adlp_lfcc.app_runtime:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
