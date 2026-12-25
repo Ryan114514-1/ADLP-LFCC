@@ -1,0 +1,14 @@
+ADLP-LFCC 2.0.0 安装说明
+
+这是一个本地 Windows 11 桌面搭档（无 Edge、无服务器）。
+
+运行条件：
+- Windows 10/11 x64；
+- Python 3.11+（安装时勾选 Add Python to PATH）；
+- 在命令行执行: python -m pip install -r requirements.txt；
+- 第一次启动时填写 DeepSeek API Key（或设置 DEEPSEEK_API_KEY）。
+
+语音播报是可选的：本地 RVC 音色模型约 1.3GB，不随安装包分发。
+文件与依赖配置见安装目录的 docs/VOICE_SETUP.md。
+
+常用操作： Ctrl+Alt+Space 打字；空闲时点击屏幕顶部的小标记打开设置。
